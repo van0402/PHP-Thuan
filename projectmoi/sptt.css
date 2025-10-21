@@ -1,0 +1,81 @@
+/* Bố cục flex để chia thành 2 phần */
+.conterner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 900px;
+    margin: 50px auto;
+}
+
+
+.laout1 {
+    width: 45%;
+    padding: 20px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    font-weight: bold;
+    color: rgb(138, 92, 92);
+    font-size: 20px;
+   left: 0%;
+}
+
+
+.laout2 {
+   
+    position: absolute;
+    right: 35%;
+    top: 30%;
+    text-align: center;
+    font-weight: bold;
+    color: rgb(132, 72, 72);
+    font-size: 20px;
+}
+
+
+
+
+
+
+/* Nút "Mua Ngay" */
+.nut2 {
+    display: inline-block;
+    padding: 12px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #e63946;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+    transition: all 0.3s ease-in-out;
+    text-align: center;
+    box-sizing: border-box;
+    margin-bottom: 10px;
+}
+
+/* Nút "Thêm Vào Giỏ Hàng" */
+.nut2:nth-child(2) {
+    background-color: #2a9d8f;
+}
+
+.nut2:hover {
+    background-color: #ff6f61;
+    transform: scale(1.05);
+}
+
+.nut2:nth-child(2):hover {
+    background-color: #21867a;
+    transform: scale(1.05);
+}
+
+/* Mô tả sản phẩm */
+.mota {
+    font-family: 'Georgia', serif;
+    font-size: 18px; 
+    color: #333; 
+    margin-top: 20px; /* Khoảng cách trên */
+    background-color: #f9f9f9; /* Màu nền sáng, nhẹ nhàng */
+    padding: 20px;
+    width: 53%;
+}

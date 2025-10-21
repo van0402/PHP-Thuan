@@ -1,0 +1,126 @@
+table{
+    border-collapse: collapse;
+    padding: 20px 20px;
+    right: 30%;
+}
+th{
+    border: 1px solid #bebebe
+}
+
+.row1{
+    display: grid;
+    grid-template-columns: repeat(4,40% ,90%);
+    margin-left: 90px;
+    
+}
+/* Đặt font chữ và nền tổng thể */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Liên kết khách mua */
+a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #007bff;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #ff5733;
+}
+
+/* Biểu tượng FontAwesome */
+i {
+    margin-right: 8px;
+    color: #333;
+}
+
+/* Bố cục bảng sản phẩm */
+.row1 {
+    width: 90%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+/* Bảng sản phẩm */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Tiêu đề bảng */
+thead {
+    background: #007bff;
+    color: white;
+    font-size: 18px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+tr:hover {
+    background: #f1f1f1;
+}
+
+/* Hình ảnh sản phẩm */
+td img {
+    max-width: 80px;
+    height: auto;
+    border-radius: 5px;
+    box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Nút thao tác */
+td span a {
+    padding: 5px 10px;
+    margin: 5px;
+    border-radius: 5px;
+    font-size: 14px;
+    text-transform: uppercase;
+    display: inline-block;
+}
+
+/* Xóa */
+td span a[href*="delete.php"] {
+    background: red;
+    color: white;
+}
+
+td span a[href*="delete.php"]:hover {
+    background: darkred;
+}
+
+/* Thêm */
+td a[href*="addproduce.php"] {
+    background: green;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+td a[href*="addproduce.php"]:hover {
+    background: darkgreen;
+}
+
+/* Sửa */
+td a[href*="edit.php"] {
+    background: orange;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+td a[href*="edit.php"]:hover {
+    background: darkorange;
+}

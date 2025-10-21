@@ -1,0 +1,79 @@
+/* Định dạng chung cho toàn bộ trang */
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('img/back.jpg'); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Định dạng khung chứa form */
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 300px;
+}
+
+/* Tiêu đề */
+h2 {
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Ô input */
+input[type="text"], input[type="password"] {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 2px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+/* Hiệu ứng khi bấm vào input */
+input[type="text"]:focus, input[type="password"]:focus {
+    border-color: #3498db;
+    box-shadow: 0 0 8px rgba(52, 152, 219, 0.5);
+    outline: none;
+}
+
+/* Nút đăng nhập và đăng ký */
+button {
+    background: #3498db;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Hiệu ứng khi di chuột vào nút */
+button:hover {
+    background: #2980b9;
+}
+
+/* Định dạng liên kết */
+a {
+    text-decoration: none;
+    display: block;
+    margin-top: 10px;
+}
+
+/* Định dạng nút trong thẻ <a> */
+a button {
+    background: #2ecc71;
+}
+
+/* Hiệu ứng hover cho nút đăng ký */
+a button:hover {
+    background: #27ae60;
+}

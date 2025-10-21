@@ -1,0 +1,28 @@
+.gioithieu {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #fffaf0;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: justify;
+}
+
+.gioithieu h3 {
+    font-size: 20px;
+    color: #8B0000;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+.gioithieu h3::first-letter {
+    font-size: 28px;
+    color: #ff4500;
+    font-weight: bold;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8;
+}
+

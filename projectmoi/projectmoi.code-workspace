@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../laravel/example-app"
+		}
+	],
+	"settings": {}
+}
